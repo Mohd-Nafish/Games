@@ -1,0 +1,505 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* NovaArcadeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* NovaArcadeApp.swift */; };
+		B10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* ContentView.swift */; };
+		B10000000000000000000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* Assets.xcassets */; };
+		B10000000000000000000010 /* GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* GameModels.swift */; };
+		B10000000000000000000011 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* Haptics.swift */; };
+		B10000000000000000000012 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000013 /* GameEngine.swift */; };
+		B10000000000000000000013 /* NebulaBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000014 /* NebulaBackground.swift */; };
+		B10000000000000000000014 /* ParticleFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000015 /* ParticleFieldView.swift */; };
+		B10000000000000000000015 /* PlayerOrbView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000016 /* PlayerOrbView.swift */; };
+		B10000000000000000000016 /* EnemyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000017 /* EnemyView.swift */; };
+		B10000000000000000000017 /* GameHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000018 /* GameHUD.swift */; };
+		B10000000000000000000018 /* GameOverOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000019 /* GameOverOverlay.swift */; };
+		B10000000000000000000019 /* NebulaDodgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000020 /* NebulaDodgeView.swift */; };
+		B10000000000000000000020 /* MenuScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000021 /* MenuScreenView.swift */; };
+		B10000000000000000000021 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000022 /* SoundManager.swift */; };
+		B10000000000000000000022 /* GameCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000023 /* GameCatalog.swift */; };
+		B10000000000000000000023 /* OrbitalShooterModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000024 /* OrbitalShooterModels.swift */; };
+		B10000000000000000000024 /* OrbitalShooterEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000025 /* OrbitalShooterEngine.swift */; };
+		B10000000000000000000025 /* OrbitalShooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000026 /* OrbitalShooterView.swift */; };
+		B10000000000000000000026 /* OrbitalShooterMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000027 /* OrbitalShooterMenuView.swift */; };
+		B10000000000000000000027 /* OrbitalShooterHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000028 /* OrbitalShooterHUD.swift */; };
+		B10000000000000000000028 /* OrbitalShooterGameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000029 /* OrbitalShooterGameOverView.swift */; };
+		B10000000000000000000029 /* OrbitalShooterBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000030 /* OrbitalShooterBackground.swift */; };
+		B10000000000000000000030 /* OrbitalShooterParticleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000031 /* OrbitalShooterParticleView.swift */; };
+		B10000000000000000000031 /* machine-gun-burst.m4a in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000032 /* machine-gun-burst.m4a */; };
+		B10000000000000000000032 /* TicTacToeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000033 /* TicTacToeModels.swift */; };
+		B10000000000000000000033 /* TicTacToeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000034 /* TicTacToeEngine.swift */; };
+		B10000000000000000000034 /* TicTacToeBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000035 /* TicTacToeBoardView.swift */; };
+		B10000000000000000000035 /* TicTacToeMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000036 /* TicTacToeMenuView.swift */; };
+		B10000000000000000000036 /* TicTacToeResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000037 /* TicTacToeResultView.swift */; };
+		B10000000000000000000037 /* TicTacToeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000038 /* TicTacToeView.swift */; };
+		B10000000000000000000038 /* NebulaSignalModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000039 /* NebulaSignalModels.swift */; };
+		B10000000000000000000039 /* NebulaSignalEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000040 /* NebulaSignalEngine.swift */; };
+		B10000000000000000000040 /* NebulaSignalOrbPadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000041 /* NebulaSignalOrbPadView.swift */; };
+		B10000000000000000000041 /* NebulaSignalParticleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000042 /* NebulaSignalParticleView.swift */; };
+		B10000000000000000000042 /* NebulaSignalHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000043 /* NebulaSignalHUD.swift */; };
+		B10000000000000000000043 /* NebulaSignalMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000044 /* NebulaSignalMenuView.swift */; };
+		B10000000000000000000044 /* NebulaSignalGameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000045 /* NebulaSignalGameOverView.swift */; };
+		B10000000000000000000045 /* NebulaSignalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000046 /* NebulaSignalView.swift */; };
+		B10000000000000000000046 /* GravityFlipModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000047 /* GravityFlipModels.swift */; };
+		B10000000000000000000047 /* GravityFlipEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000048 /* GravityFlipEngine.swift */; };
+		B10000000000000000000048 /* GravityFlipHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000049 /* GravityFlipHUD.swift */; };
+		B10000000000000000000049 /* GravityFlipMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000050 /* GravityFlipMenuView.swift */; };
+		B10000000000000000000050 /* GravityFlipGameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000051 /* GravityFlipGameOverView.swift */; };
+		B10000000000000000000051 /* GravityFlipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000052 /* GravityFlipView.swift */; };
+		B10000000000000000000052 /* GameQuitToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000053 /* GameQuitToolbar.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B20000000000000000000001 /* NovaArcadeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NovaArcadeApp.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B20000000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B20000000000000000000011 /* GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000012 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		B20000000000000000000013 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000014 /* NebulaBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaBackground.swift; sourceTree = "<group>"; };
+		B20000000000000000000015 /* ParticleFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticleFieldView.swift; sourceTree = "<group>"; };
+		B20000000000000000000016 /* PlayerOrbView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerOrbView.swift; sourceTree = "<group>"; };
+		B20000000000000000000017 /* EnemyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnemyView.swift; sourceTree = "<group>"; };
+		B20000000000000000000018 /* GameHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUD.swift; sourceTree = "<group>"; };
+		B20000000000000000000019 /* GameOverOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverOverlay.swift; sourceTree = "<group>"; };
+		B20000000000000000000020 /* NebulaDodgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaDodgeView.swift; sourceTree = "<group>"; };
+		B20000000000000000000021 /* MenuScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuScreenView.swift; sourceTree = "<group>"; };
+		B20000000000000000000022 /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		B20000000000000000000023 /* GameCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCatalog.swift; sourceTree = "<group>"; };
+		B20000000000000000000024 /* OrbitalShooterModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000025 /* OrbitalShooterEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000026 /* OrbitalShooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterView.swift; sourceTree = "<group>"; };
+		B20000000000000000000027 /* OrbitalShooterMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterMenuView.swift; sourceTree = "<group>"; };
+		B20000000000000000000028 /* OrbitalShooterHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterHUD.swift; sourceTree = "<group>"; };
+		B20000000000000000000029 /* OrbitalShooterGameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterGameOverView.swift; sourceTree = "<group>"; };
+		B20000000000000000000030 /* OrbitalShooterBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterBackground.swift; sourceTree = "<group>"; };
+		B20000000000000000000031 /* OrbitalShooterParticleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbitalShooterParticleView.swift; sourceTree = "<group>"; };
+		B20000000000000000000032 /* machine-gun-burst.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "machine-gun-burst.m4a"; sourceTree = "<group>"; };
+		B20000000000000000000033 /* TicTacToeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000034 /* TicTacToeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000035 /* TicTacToeBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeBoardView.swift; sourceTree = "<group>"; };
+		B20000000000000000000036 /* TicTacToeMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeMenuView.swift; sourceTree = "<group>"; };
+		B20000000000000000000037 /* TicTacToeResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeResultView.swift; sourceTree = "<group>"; };
+		B20000000000000000000038 /* TicTacToeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToeView.swift; sourceTree = "<group>"; };
+		B20000000000000000000039 /* NebulaSignalModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000040 /* NebulaSignalEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000041 /* NebulaSignalOrbPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalOrbPadView.swift; sourceTree = "<group>"; };
+		B20000000000000000000042 /* NebulaSignalParticleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalParticleView.swift; sourceTree = "<group>"; };
+		B20000000000000000000043 /* NebulaSignalHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalHUD.swift; sourceTree = "<group>"; };
+		B20000000000000000000044 /* NebulaSignalMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalMenuView.swift; sourceTree = "<group>"; };
+		B20000000000000000000045 /* NebulaSignalGameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalGameOverView.swift; sourceTree = "<group>"; };
+		B20000000000000000000046 /* NebulaSignalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NebulaSignalView.swift; sourceTree = "<group>"; };
+		B20000000000000000000047 /* GravityFlipModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipModels.swift; sourceTree = "<group>"; };
+		B20000000000000000000048 /* GravityFlipEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000049 /* GravityFlipHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipHUD.swift; sourceTree = "<group>"; };
+		B20000000000000000000050 /* GravityFlipMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipMenuView.swift; sourceTree = "<group>"; };
+		B20000000000000000000051 /* GravityFlipGameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipGameOverView.swift; sourceTree = "<group>"; };
+		B20000000000000000000052 /* GravityFlipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityFlipView.swift; sourceTree = "<group>"; };
+		B20000000000000000000053 /* GameQuitToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameQuitToolbar.swift; sourceTree = "<group>"; };
+		B30000000000000000000001 /* NovaArcade.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NovaArcade.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B40000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B50000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B50000000000000000000002 /* NovaArcade */,
+				B50000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B50000000000000000000002 /* NovaArcade */ = {
+			isa = PBXGroup;
+			children = (
+				B50000000000000000000009 /* App */,
+				B50000000000000000000010 /* Shared */,
+				B50000000000000000000011 /* Games */,
+				B20000000000000000000009 /* Assets.xcassets */,
+				B20000000000000000000010 /* Info.plist */,
+			);
+			path = NovaArcade;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B30000000000000000000001 /* NovaArcade.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000009 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000001 /* NovaArcadeApp.swift */,
+				B20000000000000000000002 /* ContentView.swift */,
+				B20000000000000000000023 /* GameCatalog.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000010 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000022 /* SoundManager.swift */,
+				B20000000000000000000012 /* Haptics.swift */,
+				B20000000000000000000053 /* GameQuitToolbar.swift */,
+				B50000000000000000000014 /* Audio */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000014 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000032 /* machine-gun-burst.m4a */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000011 /* Games */ = {
+			isa = PBXGroup;
+			children = (
+				B50000000000000000000012 /* NebulaDodge */,
+				B50000000000000000000013 /* OrbitalShooter */,
+				B50000000000000000000015 /* TicTacToe */,
+				B50000000000000000000016 /* NebulaSignal */,
+				B50000000000000000000017 /* GravityFlip */,
+			);
+			path = Games;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000012 /* NebulaDodge */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000020 /* NebulaDodgeView.swift */,
+				B20000000000000000000021 /* MenuScreenView.swift */,
+				B20000000000000000000013 /* GameEngine.swift */,
+				B20000000000000000000011 /* GameModels.swift */,
+				B20000000000000000000014 /* NebulaBackground.swift */,
+				B20000000000000000000015 /* ParticleFieldView.swift */,
+				B20000000000000000000016 /* PlayerOrbView.swift */,
+				B20000000000000000000017 /* EnemyView.swift */,
+				B20000000000000000000018 /* GameHUD.swift */,
+				B20000000000000000000019 /* GameOverOverlay.swift */,
+			);
+			path = NebulaDodge;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000013 /* OrbitalShooter */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000026 /* OrbitalShooterView.swift */,
+				B20000000000000000000027 /* OrbitalShooterMenuView.swift */,
+				B20000000000000000000025 /* OrbitalShooterEngine.swift */,
+				B20000000000000000000024 /* OrbitalShooterModels.swift */,
+				B20000000000000000000030 /* OrbitalShooterBackground.swift */,
+				B20000000000000000000031 /* OrbitalShooterParticleView.swift */,
+				B20000000000000000000028 /* OrbitalShooterHUD.swift */,
+				B20000000000000000000029 /* OrbitalShooterGameOverView.swift */,
+			);
+			path = OrbitalShooter;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000015 /* TicTacToe */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000038 /* TicTacToeView.swift */,
+				B20000000000000000000036 /* TicTacToeMenuView.swift */,
+				B20000000000000000000034 /* TicTacToeEngine.swift */,
+				B20000000000000000000033 /* TicTacToeModels.swift */,
+				B20000000000000000000035 /* TicTacToeBoardView.swift */,
+				B20000000000000000000037 /* TicTacToeResultView.swift */,
+			);
+			path = TicTacToe;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000016 /* NebulaSignal */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000046 /* NebulaSignalView.swift */,
+				B20000000000000000000044 /* NebulaSignalMenuView.swift */,
+				B20000000000000000000040 /* NebulaSignalEngine.swift */,
+				B20000000000000000000039 /* NebulaSignalModels.swift */,
+				B20000000000000000000041 /* NebulaSignalOrbPadView.swift */,
+				B20000000000000000000042 /* NebulaSignalParticleView.swift */,
+				B20000000000000000000043 /* NebulaSignalHUD.swift */,
+				B20000000000000000000045 /* NebulaSignalGameOverView.swift */,
+			);
+			path = NebulaSignal;
+			sourceTree = "<group>";
+		};
+		B50000000000000000000017 /* GravityFlip */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000052 /* GravityFlipView.swift */,
+				B20000000000000000000050 /* GravityFlipMenuView.swift */,
+				B20000000000000000000048 /* GravityFlipEngine.swift */,
+				B20000000000000000000047 /* GravityFlipModels.swift */,
+				B20000000000000000000049 /* GravityFlipHUD.swift */,
+				B20000000000000000000051 /* GravityFlipGameOverView.swift */,
+			);
+			path = GravityFlip;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B60000000000000000000001 /* NovaArcade */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B80000000000000000000003 /* Build configuration list for PBXNativeTarget "NovaArcade" */;
+			buildPhases = (
+				B70000000000000000000001 /* Sources */,
+				B40000000000000000000001 /* Frameworks */,
+				B70000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NovaArcade;
+			productName = NovaArcade;
+			productReference = B30000000000000000000001 /* NovaArcade.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B90000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					B60000000000000000000001 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = B80000000000000000000001 /* Build configuration list for PBXProject "NovaArcade" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B50000000000000000000001;
+			productRefGroup = B50000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B60000000000000000000001 /* NovaArcade */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B70000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000009 /* Assets.xcassets in Resources */,
+				B10000000000000000000031 /* machine-gun-burst.m4a in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B70000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* NovaArcadeApp.swift in Sources */,
+				B10000000000000000000002 /* ContentView.swift in Sources */,
+				B10000000000000000000022 /* GameCatalog.swift in Sources */,
+				B10000000000000000000021 /* SoundManager.swift in Sources */,
+				B10000000000000000000011 /* Haptics.swift in Sources */,
+				B10000000000000000000052 /* GameQuitToolbar.swift in Sources */,
+				B10000000000000000000010 /* GameModels.swift in Sources */,
+				B10000000000000000000012 /* GameEngine.swift in Sources */,
+				B10000000000000000000013 /* NebulaBackground.swift in Sources */,
+				B10000000000000000000014 /* ParticleFieldView.swift in Sources */,
+				B10000000000000000000015 /* PlayerOrbView.swift in Sources */,
+				B10000000000000000000016 /* EnemyView.swift in Sources */,
+				B10000000000000000000017 /* GameHUD.swift in Sources */,
+				B10000000000000000000018 /* GameOverOverlay.swift in Sources */,
+				B10000000000000000000019 /* NebulaDodgeView.swift in Sources */,
+				B10000000000000000000020 /* MenuScreenView.swift in Sources */,
+				B10000000000000000000023 /* OrbitalShooterModels.swift in Sources */,
+				B10000000000000000000024 /* OrbitalShooterEngine.swift in Sources */,
+				B10000000000000000000025 /* OrbitalShooterView.swift in Sources */,
+				B10000000000000000000026 /* OrbitalShooterMenuView.swift in Sources */,
+				B10000000000000000000027 /* OrbitalShooterHUD.swift in Sources */,
+				B10000000000000000000028 /* OrbitalShooterGameOverView.swift in Sources */,
+				B10000000000000000000029 /* OrbitalShooterBackground.swift in Sources */,
+				B10000000000000000000030 /* OrbitalShooterParticleView.swift in Sources */,
+				B10000000000000000000032 /* TicTacToeModels.swift in Sources */,
+				B10000000000000000000033 /* TicTacToeEngine.swift in Sources */,
+				B10000000000000000000034 /* TicTacToeBoardView.swift in Sources */,
+				B10000000000000000000035 /* TicTacToeMenuView.swift in Sources */,
+				B10000000000000000000036 /* TicTacToeResultView.swift in Sources */,
+				B10000000000000000000037 /* TicTacToeView.swift in Sources */,
+				B10000000000000000000038 /* NebulaSignalModels.swift in Sources */,
+				B10000000000000000000039 /* NebulaSignalEngine.swift in Sources */,
+				B10000000000000000000040 /* NebulaSignalOrbPadView.swift in Sources */,
+				B10000000000000000000041 /* NebulaSignalParticleView.swift in Sources */,
+				B10000000000000000000042 /* NebulaSignalHUD.swift in Sources */,
+				B10000000000000000000043 /* NebulaSignalMenuView.swift in Sources */,
+				B10000000000000000000044 /* NebulaSignalGameOverView.swift in Sources */,
+				B10000000000000000000045 /* NebulaSignalView.swift in Sources */,
+				B10000000000000000000046 /* GravityFlipModels.swift in Sources */,
+				B10000000000000000000047 /* GravityFlipEngine.swift in Sources */,
+				B10000000000000000000048 /* GravityFlipHUD.swift in Sources */,
+				B10000000000000000000049 /* GravityFlipMenuView.swift in Sources */,
+				B10000000000000000000050 /* GravityFlipGameOverView.swift in Sources */,
+				B10000000000000000000051 /* GravityFlipView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BA0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BA0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BA0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 36Z8KKP79T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NovaArcade/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.novaarcade.lab;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BA0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 36Z8KKP79T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = NovaArcade/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.novaarcade.lab;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B80000000000000000000001 /* Build configuration list for PBXProject "NovaArcade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0000000000000000000001 /* Debug */,
+				BA0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B80000000000000000000003 /* Build configuration list for PBXNativeTarget "NovaArcade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA0000000000000000000003 /* Debug */,
+				BA0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B90000000000000000000001 /* Project object */;
+}
